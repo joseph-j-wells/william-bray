@@ -33,7 +33,7 @@ body {
 }
 
 .img-gallery > li {
-  height: 240px;
+  height: 22vw;
   flex: 1 1 auto;
 }
 
